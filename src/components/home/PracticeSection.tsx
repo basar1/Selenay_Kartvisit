@@ -9,7 +9,7 @@ export function PracticeSection() {
         <SectionHeading
           eyebrow="Faaliyet alanları"
           title="Çalışma alanlarımız"
-          description="Tarım, tesis yönetimi, inşaat ve mühendislik işlerini aynı saha disiplininde yürütüyoruz."
+          description="Doğanın en ferah kokularını yaşam alanlarınıza taşıyoruz."
         />
         <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {companyConfig.practiceAreas.map((area, index) => (

@@ -60,7 +60,7 @@ export interface Employee {
   socials: SocialLinks;
 }
 
-export type PracticeIconName = "Leaf" | "Sprout" | "Tractor" | "Building2" | "HardHat" | "Ruler";
+export type PracticeIconName = "Leaf" | "Sprout" | "Flower2" | "Droplets" | "Tractor" | "Building2" | "HardHat" | "Ruler";
 
 export interface PracticeArea {
   title: string;
@@ -89,8 +89,7 @@ export interface CompanyConfig {
   employees: Employee[];
 }
 
-const sharedAddress =
-  "Tuval Hill Residance, Atatürk Mah., İsmet İnönü Bulv, 31104. Sk. No:29 D:44, 33200 Mezitli/Mersin";
+const sharedAddress = "Şahintepe, M. Düzgün Sk. No:8, 34494 Başakşehir/İstanbul";
 
 function sharedContact(phone: string, email: string, whatsappMessage: string): ContactInfo {
   const destination = encodeURIComponent(sharedAddress);
@@ -117,39 +116,35 @@ const emptySocials: SocialLinks = {
 export const companyConfig = {
   office: {
     name: "Hayat Alfa Kolonya",
-    city: "Mersin",
-    statement: "Üretimden Geleceğe Güven İnşa Ediyoruz",
+    city: "İstanbul",
+    statement: "Doğanın kokusu Hayat'ta birleşti.",
     intro:
-      "2019 yılında Mersin'de kurulan Hayat Alfa Kolonya; 30 yıllık saha tecrübesiyle tarım, inşaat ve mühendislik alanlarında global standartlarda hizmet sunmaktadır. Amacımız proje risklerini asgariye indirerek marka değerinizi en yüksek seviyeye taşımaktır.",
+      "Birleşmek başlangıçtır, birliği sürdürmek gelişmek, birlikte çalışmak başarıdır. Hayat Alfa Kozmetik olarak doğanın en ferah kokularını yaşam alanlarınıza taşıyoruz.",
   },
   practiceAreas: [
     {
-      title: "Tarımsal Üretim",
+      title: "Kolonya Serisi",
       icon: "Leaf",
-      summary: "Lamas, Enterdonat, Mayer Limon ve Avokado yetiştiriciliği.",
-      description:
-        "Akdeniz iklimine uygun, yüksek katma değerli ve global standartlarda sürdürülebilir tarım üretimi gerçekleştiriyoruz.",
+      summary: "Limon, Tütün, Lavanta, Japon Kiraz Çiçeği, Çiçek Buketi, Gül Suyu ve Special Kolonya.",
+      description: "Limon, Tütün, Lavanta, Japon Kiraz Çiçeği, Çiçek Buketi, Gül Suyu ve Special Kolonya.",
     },
     {
-      title: "Bahçe ve Tesis Yönetimi",
+      title: "Ev Kozmetiği",
+      icon: "Flower2",
+      summary: "Bambu Çubuklu Oda Kokuları ve Oda Spreyleri.",
+      description: "Bambu Çubuklu Oda Kokuları ve Oda Spreyleri.",
+    },
+    {
+      title: "Kozmetik Tamamlayıcılar",
+      icon: "Droplets",
+      summary: "So Much Aseton serisi.",
+      description: "So Much Aseton serisi.",
+    },
+    {
+      title: "Vatan Grubu",
       icon: "Sprout",
-      summary: "Tarım operasyonlarının uçtan uca disiplinli yönetimi.",
-      description:
-        "Sahadaki 30 yıllık tecrübemizle tarımsal tesislerin verimliliğini artırıyor, riskleri minimize ediyoruz.",
-    },
-    {
-      title: "İnşaat Proje Yönetimi",
-      icon: "Building2",
-      summary: "Planlama, koordinasyon ve anahtar teslim süreç yönetimi.",
-      description:
-        "Ticari yapılar ve AVM akreditasyon süreçlerinde yüksek kalite standartlarıyla saha koordinasyonu sağlıyoruz.",
-    },
-    {
-      title: "Mühendislik Danışmanlığı",
-      icon: "Ruler",
-      summary: "Teknik karar süreçlerinde mühendislik projelendirmesi.",
-      description:
-        "Mimari ve mühendislik kararlarını uygulanabilir, ölçülebilir projelere dönüştürerek yatırımcıyı koruyoruz.",
+      summary: "Vatan Limon ve Vatan Tütün özel serisi.",
+      description: "Vatan Limon ve Vatan Tütün özel serisi.",
     },
   ],
   articles: [] as Article[],

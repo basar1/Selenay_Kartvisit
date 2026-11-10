@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import {
   Building2,
+  Droplets,
+  Flower2,
   HardHat,
   Leaf,
   Ruler,
@@ -13,6 +15,8 @@ import type { PracticeIconName } from "@/data/companyConfig";
 const practiceIcons: Record<PracticeIconName, LucideIcon> = {
   Leaf,
   Sprout,
+  Flower2,
+  Droplets,
   Tractor,
   Building2,
   HardHat,

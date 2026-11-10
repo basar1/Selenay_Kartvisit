@@ -39,6 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="tr"
       data-theme={companyConfig.activeTheme}
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
       className={`${playfair.variable} ${jakarta.variable} h-full scroll-smooth antialiased`}
     >
