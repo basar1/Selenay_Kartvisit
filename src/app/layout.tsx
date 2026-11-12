@@ -17,7 +17,15 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const shareImage = {
+  url: "/hayatlogo.png",
+  width: 2183,
+  height: 1348,
+  alt: "Hayat Alfa Kolonya",
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.hayatkolonya.com"),
   title: {
     default: companyConfig.office.name,
     template: `%s | ${companyConfig.office.name}`,
@@ -25,6 +33,16 @@ export const metadata: Metadata = {
   description: companyConfig.office.intro,
   applicationName: companyConfig.office.name,
   authors: [{ name: companyConfig.office.name }],
+  openGraph: {
+    type: "website",
+    locale: "tr_TR",
+    siteName: companyConfig.office.name,
+    images: [shareImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [shareImage],
+  },
 };
 
 const activeTheme = getTheme(companyConfig.activeTheme);

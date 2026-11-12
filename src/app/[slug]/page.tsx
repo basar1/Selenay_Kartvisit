@@ -21,6 +21,20 @@ export async function generateMetadata({
   return {
     title: publicName,
     description: `${publicName}, ${employee.personalInfo.title}. ${companyConfig.office.name} dijital kartviziti.`,
+    openGraph: {
+      images: [
+        {
+          url: "/hayatlogo.png",
+          width: 2183,
+          height: 1348,
+          alt: "Hayat Alfa Kolonya",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      images: ["/hayatlogo.png"],
+    },
   };
 }
 
