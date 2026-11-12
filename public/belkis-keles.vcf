@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Keleş;Belkıs;;;
+FN;CHARSET=UTF-8:Belkıs Keleş
+ORG;CHARSET=UTF-8:Hayat Alfa Kolonya
+TITLE;CHARSET=UTF-8:Muhasebe ve Finans
+TEL;TYPE=CELL,VOICE:+905317651430
+EMAIL;TYPE=INTERNET:info@hayatkolonya.com
+ADR;CHARSET=UTF-8;TYPE=WORK:;;Şahintepe\, M. Düzgün Sk. No:8\, 34494 Başakşehir/İstanbul;;;;
+END:VCARD

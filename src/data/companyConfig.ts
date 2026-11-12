@@ -195,6 +195,27 @@ export const companyConfig = {
       ),
       socials: emptySocials,
     },
+    {
+      slug: "belkis-keles",
+      personalInfo: {
+        firstName: "Belkıs",
+        lastName: "Keleş",
+        fullName: "Belkıs Keleş",
+        namePrefix: "",
+        title: "Muhasebe ve Finans",
+        barRegistration: "",
+        biography: "",
+        education: "",
+        photoUrl: "/belkis.jpg",
+        photoAlt: "Belkıs Keleş - Hayat Alfa Kolonya Muhasebe ve Finans",
+      },
+      contact: sharedContact(
+        "+905317651430",
+        "info@hayatkolonya.com",
+        "Merhaba Belkıs Hanım, dijital kartvizitiniz üzerinden ulaşıyorum.",
+      ),
+      socials: emptySocials,
+    },
   ],
 } satisfies CompanyConfig;
 
