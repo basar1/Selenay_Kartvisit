@@ -25,7 +25,7 @@ const shareImage = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.hayatkolonya.com"),
+  metadataBase: new URL("https://hayatalfa-kartvisit.pages.dev"),
   title: {
     default: companyConfig.office.name,
     template: `%s | ${companyConfig.office.name}`,
