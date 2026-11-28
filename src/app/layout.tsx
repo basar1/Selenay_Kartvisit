@@ -18,14 +18,14 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 const shareImage = {
-  url: "/hayatlogo.png",
-  width: 2183,
-  height: 1348,
-  alt: "Hayat Alfa Kolonya",
+  url: "/bowla-logo.png",
+  width: 948,
+  height: 322,
+  alt: "Bowla and More",
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hayatalfa-kartvisit.pages.dev"),
+  metadataBase: new URL("https://bowlaandmore.com"),
   title: {
     default: companyConfig.office.name,
     template: `%s | ${companyConfig.office.name}`,

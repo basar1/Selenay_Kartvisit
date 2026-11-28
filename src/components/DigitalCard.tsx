@@ -36,23 +36,23 @@ export function DigitalCard({ employee }: { employee: Employee }) {
       id="kartvizit"
       className="mx-auto flex min-h-screen w-full max-w-md scroll-mt-24 flex-col px-5 pt-[max(1.75rem,env(safe-area-inset-top))] pb-[max(1.75rem,env(safe-area-inset-bottom))]"
     >
-      <div className="relative flex flex-1 flex-col rounded-[28px] border border-line bg-hero-elevated px-6 py-8 shadow-[0_16px_40px_rgba(0,104,55,0.08)]">
+      <div className="relative flex flex-1 flex-col rounded-[28px] border border-line bg-hero-elevated px-6 py-8 shadow-[0_16px_40px_rgba(74,124,89,0.08)]">
         <div className="pointer-events-none absolute inset-2 rounded-[22px] border border-line" />
 
         <div className="relative flex flex-col items-center text-center">
           <Link href="/" aria-label={office.name} className="flex justify-center">
             <Image
-              src="/hayatlogo.svg"
+              src="/bowla-logo.png"
               alt=""
-              width={1092}
-              height={674}
+              width={948}
+              height={322}
               priority
-              className="h-28 w-auto"
+              className="h-20 w-auto max-w-full"
             />
           </Link>
 
-          <div className="mt-6 size-36 rounded-full border-2 border-[#EAB308] p-1">
-            <div className="size-full rounded-full border border-[#68A840] p-px">
+          <div className="mt-6 size-36 rounded-full border-2 border-[#D97757] p-1">
+            <div className="size-full rounded-full border border-[#4A7C59] p-px">
               <div className="size-full overflow-hidden rounded-full">
                 <RoundPortrait personalInfo={personalInfo} size={144} priority className="size-full" />
               </div>
@@ -68,7 +68,7 @@ export function DigitalCard({ employee }: { employee: Employee }) {
 
         <a
           href={vcardHref(employee.slug)}
-          className="relative mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-5 py-4 text-base font-semibold text-on-accent shadow-[0_8px_20px_rgba(0,104,55,0.16)] transition hover:bg-accent-hover"
+          className="relative mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-5 py-4 text-base font-semibold text-on-accent shadow-[0_8px_20px_rgba(74,124,89,0.16)] transition hover:bg-accent-hover"
         >
           <Download className="size-5" aria-hidden="true" />
           Rehbere Kaydet (.vcf)

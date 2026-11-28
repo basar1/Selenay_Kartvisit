@@ -1,7 +1,7 @@
 /**
  * TEK MERKEZDEN YÖNETİM
  * Şirket bilgisi ortaktır. Yeni bir çalışan eklemek için `employees` dizisine
- * yeni bir kayıt koyun. `slug` adres çubuğundaki uzantıdır (`/yunus-emre-arslan`).
+ * yeni bir kayıt koyun. `slug` adres çubuğundaki uzantıdır (`/selenay-dogan`).
  * `kart` ve `makaleler` statik sayfa olduğu için slug olarak kullanılamaz.
  *
  * Makale `content` alanı boş satırla ayrılmış paragraflardan oluşur.
@@ -60,7 +60,7 @@ export interface Employee {
   socials: SocialLinks;
 }
 
-export type PracticeIconName = "Leaf" | "Sprout" | "Flower2" | "Droplets" | "Tractor" | "Building2" | "HardHat" | "Ruler";
+export type PracticeIconName = "Utensils" | "Salad" | "ChefHat" | "Sparkles";
 
 export interface PracticeArea {
   title: string;
@@ -89,7 +89,7 @@ export interface CompanyConfig {
   employees: Employee[];
 }
 
-const sharedAddress = "Şahintepe, M. Düzgün Sk. No:8, 34494 Başakşehir/İstanbul";
+const sharedAddress = "Akdeniz, Ahmet Refik Bey Cd. 84AD, 33730 Erdemli/Mersin";
 
 function sharedContact(phone: string, email: string, whatsappMessage: string): ContactInfo {
   const destination = encodeURIComponent(sharedAddress);
@@ -115,104 +115,61 @@ const emptySocials: SocialLinks = {
 
 export const companyConfig = {
   office: {
-    name: "Hayat Alfa Kolonya",
-    city: "İstanbul",
-    statement: "Doğanın kokusu Hayat'ta birleşti.",
+    name: "Bowla and More",
+    city: "Mersin",
+    statement: "Taze Malzemeler, Özgün Tarifler, Dengeli Lezzetler",
     intro:
-      "Birleşmek başlangıçtır, birliği sürdürmek gelişmek, birlikte çalışmak başarıdır. Hayat Alfa Kozmetik olarak doğanın en ferah kokularını yaşam alanlarınıza taşıyoruz.",
+      "Bowla and More; mevsimsel ve taze ürünlerle hazırlanan modern bowl konsepti, yaratıcı mutfak reçeteleri ve özgün gastronomi deneyimi sunar.",
   },
   practiceAreas: [
     {
-      title: "Kolonya Serisi",
-      icon: "Leaf",
-      summary: "Limon, Tütün, Lavanta, Japon Kiraz Çiçeği, Çiçek Buketi, Gül Suyu ve Special Kolonya.",
-      description: "Limon, Tütün, Lavanta, Japon Kiraz Çiçeği, Çiçek Buketi, Gül Suyu ve Special Kolonya.",
+      title: "Özgün Bowl Menüler",
+      icon: "Salad",
+      summary: "Mevsimsel, besleyici ve dengeli taze kaseler.",
+      description: "Mevsimsel, besleyici ve dengeli taze kaseler.",
     },
     {
-      title: "Ev Kozmetiği",
-      icon: "Flower2",
-      summary: "Bambu Çubuklu Oda Kokuları ve Oda Spreyleri.",
-      description: "Bambu Çubuklu Oda Kokuları ve Oda Spreyleri.",
+      title: "Şefin İmza Tarifleri",
+      icon: "ChefHat",
+      summary: "Modern mutfak teknikleriyle hazırlanan özel reçeteler.",
+      description: "Modern mutfak teknikleriyle hazırlanan özel reçeteler.",
     },
     {
-      title: "Kozmetik Tamamlayıcılar",
-      icon: "Droplets",
-      summary: "So Much Aseton serisi.",
-      description: "So Much Aseton serisi.",
+      title: "Catering & Özel Etkinlikler",
+      icon: "Sparkles",
+      summary: "Kurumsal ve butik davetler için taze ikram çözümleri.",
+      description: "Kurumsal ve butik davetler için taze ikram çözümleri.",
     },
     {
-      title: "Vatan Grubu",
-      icon: "Sprout",
-      summary: "Vatan Limon ve Vatan Tütün özel serisi.",
-      description: "Vatan Limon ve Vatan Tütün özel serisi.",
+      title: "Mutfak & Menü Danışmanlığı",
+      icon: "Utensils",
+      summary: "Konsept geliştirme ve yaratıcı menü tasarımı.",
+      description: "Konsept geliştirme ve yaratıcı menü tasarımı.",
     },
   ],
   articles: [] as Article[],
-  legalCompliance:
-    "Bu platform Hayat Alfa Kolonya kurumsal kimlik standartlarına göre hazırlanmıştır.",
+  legalCompliance: "Bu platform Bowla and More kurumsal kimlik standartlarına göre hazırlanmıştır.",
   activeTheme: "emerald-dark",
   showThemeSwitcher: false,
   employees: [
     {
-      slug: "yunus-emre-arslan",
+      slug: "selenay-dogan",
       personalInfo: {
-        firstName: "Yunus Emre",
-        lastName: "Arslan",
-        fullName: "Yunus Emre Arslan",
+        firstName: "Selenay",
+        lastName: "Doğan",
+        fullName: "Selenay Doğan",
         namePrefix: "",
-        title: "Kurucu Yönetici Ortak",
+        title: "Kurucu Şef",
         barRegistration: "",
         biography: "",
         education: "",
-        photoUrl: "/yunus.jpg",
-        photoAlt: "Yunus Emre Arslan - Hayat Alfa Kolonya Kurucu Yönetici Ortak",
+        photoUrl: "/selenay.jpg",
+        photoAlt: "Selenay Doğan - Bowla and More Kurucu Şef",
       },
       contact: sharedContact(
-        "+905323912619",
-        "info@hayatkolonya.com",
-        "Merhaba Yunus Emre Bey, dijital kartvizitiniz üzerinden ulaşıyorum.",
-      ),
-      socials: emptySocials,
-    },
-    {
-      slug: "ibrahim-ethem-arslan",
-      personalInfo: {
-        firstName: "İbrahim Ethem",
-        lastName: "Arslan",
-        fullName: "İbrahim Ethem Arslan",
-        namePrefix: "",
-        title: "Kurucu Yönetici Ortak",
-        barRegistration: "",
-        biography: "",
-        education: "",
-        photoUrl: "/ibrahim.jpg",
-        photoAlt: "İbrahim Ethem Arslan - Hayat Alfa Kolonya Kurucu Yönetici Ortak",
-      },
-      contact: sharedContact(
-        "+905077593479",
-        "info@hayatkolonya.com",
-        "Merhaba İbrahim Ethem Bey, dijital kartvizitiniz üzerinden ulaşıyorum.",
-      ),
-      socials: emptySocials,
-    },
-    {
-      slug: "belkis-keles",
-      personalInfo: {
-        firstName: "Belkıs",
-        lastName: "Keleş",
-        fullName: "Belkıs Keleş",
-        namePrefix: "",
-        title: "Muhasebe ve Finans",
-        barRegistration: "",
-        biography: "",
-        education: "",
-        photoUrl: "/belkis.jpg",
-        photoAlt: "Belkıs Keleş - Hayat Alfa Kolonya Muhasebe ve Finans",
-      },
-      contact: sharedContact(
-        "+905317651430",
-        "info@hayatkolonya.com",
-        "Merhaba Belkıs Hanım, dijital kartvizitiniz üzerinden ulaşıyorum.",
+        "+905452250139",
+        "",
+        "Merhaba Selenay Hanım, dijital kartvizitiniz üzerinden ulaşıyorum.",
       ),
       socials: emptySocials,
     },

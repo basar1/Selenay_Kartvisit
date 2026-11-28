@@ -13,7 +13,7 @@ export function ArticlesSection() {
           <SectionHeading
             eyebrow="Yayınlar"
             title="Bilgilendirme yazıları"
-            description="Yazılar genel çerçeve sunar. Somut bir uyuşmazlık için hukuki tavsiye yerine geçmez."
+            description="Mutfak notları, menü duyuruları ve davet haberleri burada paylaşılır."
           />
           <Link
             href="/makaleler"

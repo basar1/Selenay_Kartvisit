@@ -5,18 +5,18 @@ import { lawyerPublicName } from "@/utils/format";
 
 const principles = [
   {
-    title: "Şeffaflık",
-    text: "Vekalet kapsamı, olası riskler, süreler ve süreç adımları müvekkille açıkça paylaşılır.",
+    title: "Tazelik",
+    text: "Kaseler mevsimsel ürünlerle, malzeme ve hazırlık yaklaşımı açıkça paylaşılır.",
     icon: Eye,
   },
   {
-    title: "Gizlilik",
-    text: "Mesleki sır kapsamındaki bilgi ve belgeler, yalnızca temsil için gerekli ölçüde ve mevzuata uygun işlenir.",
+    title: "Özen",
+    text: "Tarifler ve ikramlar, lezzeti ve servis kalitesini koruyacak biçimde hazırlanır.",
     icon: Lock,
   },
   {
-    title: "Mesleki etik",
-    text: "Çalışma düzeni, Türkiye Barolar Birliği meslek kurallarına ve reklam yasağına uygun bir bilgilendirme anlayışıyla sınırlıdır.",
+    title: "Denge",
+    text: "Menüler, Bowla and More'un taze, besleyici ve dengeli lezzet anlayışıyla tasarlanır.",
     icon: Shield,
   },
 ];
@@ -34,8 +34,8 @@ export function AboutSection({ employee }: { employee: Employee }) {
           <div>
             <SectionHeading
               eyebrow="Hakkımızda"
-              title="Kurumsal ilkelerle sınırlı bir temsil"
-              description={`${publicName}, ${personalInfo.title.toLocaleLowerCase("tr-TR")} olarak büro faaliyetini yürütür. Sicil bilgisi ilgili meslek kuruluşu kayıtlarıyla doğrulanabilir.`}
+              title="Taze mutfak, net bir anlayış"
+              description={`${publicName}, ${personalInfo.title.toLocaleLowerCase("tr-TR")} olarak Bowla and More mutfağını yönetir.`}
             />
             <div className="mt-8 space-y-4">
               {paragraphs.map((paragraph) => (
@@ -47,7 +47,7 @@ export function AboutSection({ employee }: { employee: Employee }) {
           </div>
 
           <aside className="h-fit rounded-3xl border border-line bg-surface p-6">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent-2">Sicil</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent-2">Mutfak</p>
             <p className="mt-3 font-display text-2xl text-ink">{publicName}</p>
             <p className="mt-2 text-sm leading-6 text-muted">{personalInfo.barRegistration}</p>
             <div className="mt-6 border-t border-line pt-6">

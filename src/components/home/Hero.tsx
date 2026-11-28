@@ -23,7 +23,7 @@ export function Hero({ employee }: { employee: Employee }) {
           </h1>
           <p className="mt-6 max-w-xl text-base leading-8 text-on-hero-muted">{office.intro}</p>
           <p className="mt-4 text-sm font-medium tracking-wide text-accent-2">
-            Mesleki ilkeler ve hukuki güvence
+            Mevsimsel ürünler, özgün kaseler
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a

@@ -43,7 +43,7 @@ export default function HomePage() {
                     href={`/${employee.slug}`}
                     className="flex h-full flex-col rounded-3xl border border-line bg-surface p-6 transition hover:border-accent-2"
                   >
-                    <span className="relative size-20 overflow-hidden rounded-full border-2 border-[#EAB308]">
+                    <span className="relative size-20 overflow-hidden rounded-full border-2 border-[#D97757]">
                       <Image
                         src={employee.personalInfo.photoUrl}
                         alt={employee.personalInfo.photoAlt || publicName}

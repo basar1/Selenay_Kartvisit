@@ -77,12 +77,12 @@ export function SiteHeader({ employee }: { employee?: Employee }) {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
           <Link href="/" className="flex min-w-0 items-center" onClick={() => setOpen(false)}>
             <Image
-              src="/hayatlogo.svg"
+              src="/bowla-logo.png"
               alt={office.name}
-              width={1092}
-              height={674}
+              width={948}
+              height={322}
               priority
-              className="h-16 w-auto sm:h-[4.5rem]"
+              className="h-14 w-auto max-w-[12rem] sm:h-16 sm:max-w-none"
             />
           </Link>
 
@@ -109,7 +109,7 @@ export function SiteHeader({ employee }: { employee?: Employee }) {
               href={contactHref}
               className="rounded-full bg-accent px-4 py-2 text-sm font-semibold text-on-accent transition hover:bg-accent-hover"
             >
-              {employee ? "Randevu / İletişim" : "Ekip"}
+              {employee ? "İletişim" : "Ekip"}
             </Link>
           </div>
 
@@ -150,7 +150,7 @@ export function SiteHeader({ employee }: { employee?: Employee }) {
                 className="rounded-full bg-accent px-4 py-3 text-center text-sm font-semibold text-on-accent"
                 onClick={() => setOpen(false)}
               >
-                {employee ? "Randevu / İletişim" : "Ekip"}
+                {employee ? "İletişim" : "Ekip"}
               </Link>
             </div>
           </nav>

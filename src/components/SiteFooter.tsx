@@ -38,7 +38,7 @@ export function SiteFooter({ employee }: { employee?: Employee }) {
     <footer className="border-t border-line bg-canvas">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-[1.4fr_0.8fr_1fr]">
         <div>
-          <Image src="/hayatlogo.svg" alt={office.name} width={1092} height={674} className="h-20 w-auto" />
+          <Image src="/bowla-logo.png" alt={office.name} width={948} height={322} className="h-16 w-auto max-w-full" />
           {employee ? (
             <>
               <p className="mt-3 max-w-sm text-sm leading-7 text-muted">

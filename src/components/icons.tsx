@@ -1,26 +1,12 @@
 import type { ReactNode } from "react";
-import {
-  Building2,
-  Droplets,
-  Flower2,
-  HardHat,
-  Leaf,
-  Ruler,
-  Sprout,
-  Tractor,
-  type LucideIcon,
-} from "lucide-react";
+import { ChefHat, Salad, Sparkles, Utensils, type LucideIcon } from "lucide-react";
 import type { PracticeIconName } from "@/data/companyConfig";
 
 const practiceIcons: Record<PracticeIconName, LucideIcon> = {
-  Leaf,
-  Sprout,
-  Flower2,
-  Droplets,
-  Tractor,
-  Building2,
-  HardHat,
-  Ruler,
+  Utensils,
+  Salad,
+  ChefHat,
+  Sparkles,
 };
 
 export function PracticeIcon({

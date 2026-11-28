@@ -24,16 +24,16 @@ export async function generateMetadata({
     openGraph: {
       images: [
         {
-          url: "/hayatlogo.png",
-          width: 2183,
-          height: 1348,
-          alt: "Hayat Alfa Kolonya",
+          url: "/bowla-logo.png",
+          width: 948,
+          height: 322,
+          alt: "Bowla and More",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      images: ["/hayatlogo.png"],
+      images: ["/bowla-logo.png"],
     },
   };
 }

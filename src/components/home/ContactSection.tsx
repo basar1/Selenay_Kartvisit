@@ -15,8 +15,8 @@ export function ContactSection({ employee }: { employee: Employee }) {
       <div className="mx-auto max-w-6xl px-4 py-20">
         <SectionHeading
           eyebrow="İletişim ve konum"
-          title="Ön görüşme ve ofis"
-          description="Telefon, e-posta veya WhatsApp üzerinden ulaşabilirsiniz. Randevu, ilettiğiniz konunun niteliğine göre planlanır."
+          title="Mutfak ve davetler"
+          description="Telefon veya WhatsApp üzerinden menü, catering ve davet talepleriniz için ulaşabilirsiniz."
         />
 
         <div className="mt-12 grid gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">

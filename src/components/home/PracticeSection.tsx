@@ -9,7 +9,7 @@ export function PracticeSection() {
         <SectionHeading
           eyebrow="Faaliyet alanları"
           title="Çalışma alanlarımız"
-          description="Doğanın en ferah kokularını yaşam alanlarınıza taşıyoruz."
+          description={companyConfig.office.statement}
         />
         <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {companyConfig.practiceAreas.map((area, index) => (
@@ -18,7 +18,7 @@ export function PracticeSection() {
               className="flex h-full flex-col rounded-3xl border border-line bg-canvas p-6 transition hover:border-accent-2"
             >
               <div className="flex items-center justify-between">
-                <span className="grid size-11 place-items-center rounded-full border border-accent-2 text-accent-2">
+                <span className="grid size-11 place-items-center rounded-full border border-line bg-action text-accent">
                   <PracticeIcon name={area.icon} className="size-5" />
                 </span>
                 <span className="font-display text-sm text-accent-2">
