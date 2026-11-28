@@ -18,14 +18,16 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 const shareImage = {
-  url: "/bowla-logo.png",
-  width: 948,
-  height: 322,
-  alt: "Bowla and More",
+  url: "/og.jpg",
+  width: 1200,
+  height: 630,
+  alt: "Selenay Doğan - Bowla and More",
 };
 
+const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? process.env.CF_PAGES_URL;
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bowlaandmore.com"),
+  metadataBase: new URL(configuredSiteUrl || "http://localhost:3000"),
   title: {
     default: companyConfig.office.name,
     template: `%s | ${companyConfig.office.name}`,

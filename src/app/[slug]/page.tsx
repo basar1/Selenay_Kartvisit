@@ -24,16 +24,16 @@ export async function generateMetadata({
     openGraph: {
       images: [
         {
-          url: "/bowla-logo.png",
-          width: 948,
-          height: 322,
-          alt: "Bowla and More",
+          url: "/og.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Selenay Doğan - Bowla and More",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      images: ["/bowla-logo.png"],
+      images: ["/og.jpg"],
     },
   };
 }
